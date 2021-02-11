@@ -16,5 +16,5 @@
     * This form will require an existing Game Collection Key
         * `POST /game_data/:collectionKey`
 
-### `game_data/:collectionKey`
+### `/game_data/:collectionKey`
 * This route will display the aggregate stats of every game added to this Game Collection.
