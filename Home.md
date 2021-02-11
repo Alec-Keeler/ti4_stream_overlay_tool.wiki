@@ -5,3 +5,4 @@ This webapp is intended to be used to read data from Raptor1210's Twilight Imper
 [Link to Live Site](https://lmgtfy.app/#gsc.tab=0)
 
 * [Database Schema](https://github.com/Alec-Keeler/ti4_stream_overlay_tool/wiki/Database-Schema)
+* [Routes](https://github.com/Alec-Keeler/ti4_stream_overlay_tool/wiki/_new)
