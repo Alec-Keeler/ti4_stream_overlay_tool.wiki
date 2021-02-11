@@ -8,3 +8,4 @@ To use, in a Tabletop Simulator game using Raptor's TI4 mod, type "!gamedata any
 
 * [Database Schema](https://github.com/Alec-Keeler/ti4_stream_overlay_tool/wiki/Database-Schema)
 * [Routes](https://github.com/Alec-Keeler/ti4_stream_overlay_tool/wiki/_new)
+* [Sample Data](https://github.com/Alec-Keeler/ti4_stream_overlay_tool/wiki/Sample-Data)
