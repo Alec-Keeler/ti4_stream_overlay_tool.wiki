@@ -15,9 +15,9 @@
 |-------------------|-----------|--------------------------------|
 | id                | integer   | not null, primary key          |
 | tournyRound       | integer   | not null                       |
-| firstRoundOrder   | enum      | not null                       |
-| secondRoundOrder  | enum      | not null                       |
-| finalRoundOrder   | enum      | not null                       |
+| firstRoundOrder   | string    | not null                       |
+| secondRoundOrder  | string    | not null                       |
+| finalRoundOrder   | string    | not null                       |
 | finalRoundNum     | integer   | not null                       |
 | collectionId      | integer   | not null, foreign key          |
 | playerId          | integer   | not null, foreign key          |
