@@ -14,8 +14,9 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | id                | integer   | not null, primary key          |
-| tournyRound        | string    | not null                       |
+| tournyRound       | integer   | not null                       |
 | firstRoundOrder   | enum      | not null                       |
+| secondRoundOrder  | enum      | not null                       |
 | finalRoundOrder   | enum      | not null                       |
 | finalRoundNum     | integer   | not null                       |
 | collectionId      | integer   | not null, foreign key          |
